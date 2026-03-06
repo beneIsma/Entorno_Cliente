@@ -1,0 +1,112 @@
+@import "./icons/bootstrap-icons.min.css";
+body,html {
+    margin: 0;
+    padding: 0;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: #172834;
+}
+.caja {
+    background-color:  #0f202c;
+    width: 440px;
+    height: 580px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.16);
+    border: #0f202c;
+}
+.fondoImagen {
+    width: 40%;
+    top: 40px;
+    margin: auto;
+}
+.caja1 {
+    background-color:  #0f202c;
+    width: 440px;
+    height: 760px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.16);
+    border: #0f202c;
+}
+.logo {
+    cursor: pointer;
+    width: 20%;
+}
+.botonIcono {
+    font-size: 30px;
+    font-family: Lato, serif;
+    border: none;
+}
+.inputs {
+    background-color: rgba(255, 255, 255, 0.29);
+    border: none;
+}
+.inputs:hover {
+    background-color: rgba(96, 96, 96, 0.8);
+}
+.btnAcceso {
+    border: none;
+    width: 35%;
+}
+.btnAcceso:hover {
+    box-shadow: 0 6px 10px rgba(80, 182, 255, 0.31);
+}
+.btnForgot:hover {
+    text-decoration: underline;
+}
+p {
+    color: white;
+    font-family: Lancelot,sans-serif;
+}
+.btnRegistro {
+    text-decoration: 10% underline;
+    text-underline-offset: 8px;
+}
+.btnRegistro:hover{
+    text-decoration-color: #0090ff;
+}
+
+.cajitas {
+    height: 50px;
+    width: 110px;
+    background-color: black;
+    border: none;
+}
+
+div.form {
+    display: none;
+}
+
+div.form.active {
+    display: block;
+}
+.cajaRestablecerPassword {
+    margin-top: 140px;
+    width: 440px;
+    height: 400px;
+    background-color:  #0f202c;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.16);
+    border: #0f202c;
+}
+form div.steps {
+    display: none;
+}
+form div.steps.active {
+    display: block;
+}
+
+form .show-password {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10px;
+    cursor: pointer;
+}
+
+form .show-password i {
+    color: #001f49;
+}

@@ -1,0 +1,32 @@
+.logo {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    left: 100px;
+    bottom: 150px;
+    animation: moveLeftToRight .5s ease-in-out infinite alternate-reverse;
+}
+@keyframes moveLeftToRight {
+    from {
+        left: 20px;
+    }
+    to {
+        left: 35px;
+    }
+}
+.imgagen {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    bottom: 70px;
+    left: 0px;
+}
+.imagen {
+    left: 200px;
+}
+.fondo {
+    background-image: url("../Img/fondoo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 320px;
+}

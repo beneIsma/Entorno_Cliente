@@ -1,0 +1,104 @@
+/** {*/
+/*    border:1px solid cornflowerblue;*/
+/*}*/
+body {
+    background: antiquewhite;
+}
+.fondoAzul {
+    background-color: #0a0e1e;
+}
+.cajaNaranja {
+    background-color: #e78900;
+
+}
+.circulo {
+    background-color: white;
+    height: 40px;
+}
+.circulo1 {
+    background-color: white;
+    max-width: 15%;
+    width: 50px;
+    height: 40px;
+}
+.cajaTextoNaranja {
+    width: 190px;
+}
+.cont {
+    width: 500px;
+}
+#textoFRESHEAT {
+    font-size: 10px;
+}
+p {
+    color: white;
+}
+.icons {
+    width: 40px;
+    height: 40px;
+}
+.icons:hover {
+    background-color: red;
+    transition-duration: 0.2s;
+    transition-timing-function: ease;
+    cursor: pointer;
+    transform: scale3d(1,1,1.7);
+}
+.icon {
+    width: 100px;
+    height: 30px;
+}
+.linea {
+    color: #ff7200;
+    border-width: 5px;
+    width: 110px;
+}
+.cirIcon {
+    margin-top: 11px;
+}
+.lista {
+    list-style-type: none;
+}
+li {
+    font-size: 19px;
+    font-weight: bold;
+}
+.mycustom::before {
+    content: "";
+    margin-right: 7px;
+}
+.enlaces {
+    transition: 0.9s;
+}
+.enlaces:hover {
+    transform: translateX(8px);
+    transition-duration: 1s;
+}
+.enlace:hover {
+    color: red;
+}
+.enlace {
+    color: white;
+    transition-duration: 0.2s;
+}
+.hr1 {
+    color: #ffb200;
+    border-width: 4px;
+    width: 50px;
+}
+.hr2 {
+    color: white;
+    border-width: 4px;
+    width: 80px;
+}
+.horario {
+    color: orange;
+}
+.email {
+
+}
+.checkbox {
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+}

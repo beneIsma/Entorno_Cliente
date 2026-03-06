@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sesiones</title>
+</head>
+<body>
+<h1>SESIONES</h1>
+<script>
+    let persona = {
+        nombre: 'John',
+        nota: 2,
+    }
+    localStorage.setItem('clase', JSON.stringify(persona)) //Asignar
+    console.log(localStorage.getItem('clase')) //Obtener
+    console.log(JSON.parse(localStorage.getItem('clase')).nombre)
+    setTimeout(()=> {
+        localStorage.removeItem('clase') //Elimina un item
+    },2000)
+    localStorage.clear() //Elimina todos los parametros
+    sessionStorage.setItem('clase2', JSON.stringify(persona))
+    console.log(JSON.parse(sessionStorage.getItem('clase2')).nota)
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <h1>Titulo</h1>
+    <h2 id="h2">Titulo 2</h2>
+    <div id="practicando">
+        <p class="custom">hola</p>
+        <p class="custom">mundo</p>
+        <p class="custom">saliendo...</p>
+    </div>
+    <script>
+        const varh1 = document.getElementById("h1") //OBTIENE EL ELEMENTO CON ID H1 YA SEA #ID O LA ETIQUETA H1
+        const varh2 = document.getElementById("h2")
+        console.log(varh1)
+        console.log(varh2)
+        const varpracticando = document.getElementById("practicando")
+        console.log(varpracticando)
+        const varP = document.querySelector("p") //OBTIENE EL PRIMER ELEMENTO 'P' QUE ENCUENTRE EN MI HTML
+        console.log(varP)
+        const var1 = document.querySelector("#h2") //OBTIENE EL PRIMER ELEMENTO CON ID H2
+        console.log(var1)
+        const var2 = document.querySelector(".custom") //OBTIENE EL PRIMER ELEMENTO CUYA CLASE SEA CUSTOM
+        console.log(var2)
+        const var3 = document.querySelectorAll("p") //OBTIENE TODOS LOS ELEMETOS 'P' DE MI CONTENIDO HTML
+        console.log(var3)
+
+    </script>
+</body>
+</html>

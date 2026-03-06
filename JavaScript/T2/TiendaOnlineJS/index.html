@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesion</title>
+    <link rel="stylesheet" type="text/css" href="./assets/lib/css/bootstrap.css">
+    <link rel="stylesheet" type="text/css" href="./assets/lib/css/">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <script src="assets/lib/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<body>
+<div class="fondoImagen position-relative">
+    <img src="assets/img/fondoIMG.svg" class="position-absolute z-0 mt-5">
+
+
+    <div class="form active container position-relative z-1" data-id="login">
+        <div class="d-flex align-items-center justify-content-center">
+            <img src="assets/img/logoImg.svg" class="logo mb-5">
+        </div>
+        <div class="container rounded-3 caja">
+            <div class="ms-4 me-4">
+                <pre></pre>
+                <pre></pre>
+                <pre></pre>
+                <p class="mb-3 h4 text-white">Iniciar sesión en la cuenta</p>
+                <p class="h5 text-white">Acceso a la herramienta más poderosa de toda la industria del diseño y la
+                    web.</p>
+                <div class="mt-4">
+                    <form>
+                        <input type="email" class="form-control mb-3 inputs p-2 px-3"
+                               placeholder="Dirección de correo electrónico">
+                        <div class="invalid-feedback">
+                            Este campo es obligatorio.
+                        </div>
+                        <div class="form-floating position-relative">
+                            <input type="password" class="form-control inputs p-2 px-3 input" data-type="password"
+                                   placeholder="Contraseña">
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <div class="show-password" onclick="cambiarEstado(this)">
+                                <i class="bi bi-eye-fill fs-5"></i>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="d-flex align-items-center mt-4">
+                    <!-- onclick="eventoClickV1('registro')"-->
+                    <button type="submit" id="Acceso"
+                            class="btn btn-sm btnAcceso px-4 p-2 bg-primary text-white rounded-2 loginForm">Acceso
+                    </button>
+                    <button type="button"
+                            class="btn btn-sm btnForgot text-white ms-4 mt-1 position-relative password changeForm">
+                        ¿Olvidaste tu contraseña?
+                    </button>
+                </div>
+                <p class="mt-5 text-secondary">O inicia sesión con</p>
+                <div class="row g-2">
+                    <div class="col">
+                        <button class="btn btn-sm btnEn w-100 bg-black">
+                            <div class="d-flex align-items-center gap-2 justify-content-center">
+                                <i class="bi bi-facebook fs-4 text-primary"></i>
+                                <span class="text-secondary">Facebook</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="col">
+                        <button class="btn btn-sm btnEn w-100 bg-black">
+                            <div class="d-flex align-items-center gap-2 justify-content-center">
+                                <i class="bi bi-google fs-4 text-danger"></i>
+                                <span class="text-secondary">Google</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="col">
+                        <button class="btn btn-sm btnEn w-100 bg-black">
+                            <div class="d-flex align-items-center gap-2 justify-content-center">
+                                <i class="bi bi-linkedin fs-4 text-primary"></i>
+                                <span class="text-secondary">LinkedIn</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <div>
+                    <button type="button" class="btn btnRegistro mt-2 fs-6 text-white changeForm">Registrar una nueva
+                        cuenta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!--Registro-->
+    <div class="form container position-relative z-1" data-id="registro">
+        <div class="d-flex align-items-center justify-content-center">
+            <img src="assets/img/logoImg.svg" class="logo mb-5">
+        </div>
+        <div class="container rounded-3 caja1">
+            <div class="ms-4 me-4">
+                <pre></pre>
+                <pre></pre>
+                <pre></pre>
+                <p class="mb-3 h4 text-white">Registrar una nueva cuenta</p>
+                <p class="h5 text-white">Acceso a la herramienta más poderosa de toda la industria del diseño y la
+                    web.</p>
+                <div class="mt-4">
+                    <form>
+
+                        <div class="steps active">
+                            <input type="text" class="form-control mb-3 inputs p-2 px-3" placeholder="Nombre completo">
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <input type="email" class="form-control mb-3 inputs p-2 px-3"
+                                   placeholder="Dirección de correo electrónico">
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <div class="form-floating position-relative">
+                                <input type="password" class="form-control inputs p-2 px-3 input" data-type="password"
+                                       placeholder="Contraseña">
+                                <div class="show-password" onclick="cambiarEstado(this)">
+                                    <i class="bi bi-eye-fill fs-5"></i>
+                                </div>
+                            </div>
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <button type="button" class="btn btn-sm d-block bg-danger btn-steps mt-2" data-type="next">
+                                Siguiente
+                            </button>
+                        </div>
+
+                        <div class="steps">
+                            <input type="number" min="0" max="100" class="form-control mb-3 inputs p-2 px-3"
+                                   placeholder="Edad">
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <input type="text" class="form-control mb-3 inputs p-2 px-3" placeholder="Dirección">
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <input type="tel" class="form-control mb-3 inputs p-2 px-3" id="registerPhone"
+                                   placeholder="+34 632456234">
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <input type="text" class="form-control inputs p-2 px-3 mb-3" placeholder="Pais">
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <input type="text" class="form-control inputs p-2 px-3" placeholder="Ciudad">
+                            <div class="invalid-feedback">
+                                Este campo es obligatorio.
+                            </div>
+                            <button type="button" class="btn btn-sm d-block bg-danger btn-steps mt-2" data-type="back">
+                                Atrás
+                            </button>
+                        </div>
+
+                    <div class="d-flex align-items-center mt-4">
+                        <!--onclick="eventoClickV1('login')"-->
+                        <button type="submit"
+                                class="btn btn-sm btnAcceso px-4 p-2 bg-primary text-white rounded-2 btn-steps"
+                                data-type="registro">Registro
+                        </button>
+                    </div>
+                </form>
+                </div>
+                <p class="mt-5 text-secondary">O regístrate con</p>
+                <div class="row g-2">
+                    <div class="col">
+                        <button class="btn btn-sm btnEn w-100 bg-black">
+                            <div class="d-flex align-items-center gap-2 justify-content-center">
+                                <i class="bi bi-facebook fs-4 text-primary"></i>
+                                <span class="text-secondary">Facebook</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="col">
+                        <button class="btn btn-sm btnEn w-100 bg-black">
+                            <div class="d-flex align-items-center gap-2 justify-content-center">
+                                <i class="bi bi-google fs-4 text-danger"></i>
+                                <span class="text-secondary">Google</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="col">
+                        <button class="btn btn-sm btnEn w-100 bg-black">
+                            <div class="d-flex align-items-center gap-2 justify-content-center">
+                                <i class="bi bi-linkedin fs-4 text-primary"></i>
+                                <span class="text-secondary">LinkedIn</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <button type="button" class="btn btnRegistro mt-3 fs-6 text-white changeForm">Iniciar sesión en la
+                        cuenta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="form container position-relative z-1" data-id="password">
+        <div class="d-flex align-items-center justify-content-center">
+            <img src="assets/img/logoImg.svg" class="logo mb-5">
+        </div>
+        <div class="container rounded-3 cajaRestablecerPassword">
+            <div class="ms-4 me-4">
+                <pre></pre>
+                <pre></pre>
+                <pre></pre>
+                <p class="mb-3 h4 text-white">Restablecer contraseña</p>
+                <p class="h5 text-white">Para restablecer su contraseña, ingrese la dirección de correo electrónico que
+                    utiliza para iniciar sesión en iofrm</p>
+                <div class="mt-4">
+                    <form>
+                        <input type="email" class="form-control mb-3 inputs p-2 px-3"
+                               placeholder="Dirección de correo electrónico">
+                    </form>
+                </div>
+                <div class="d-flex align-items-center mt-4">
+                    <button type="button" class="btn btn-sm btnAcceso bg-primary text-white rounded-2 d-block w-100">
+                        Enviar enlace de restablecimiento
+                    </button>
+                </div>
+                <br>
+                <div>
+                    <button type="button"
+                            class="btn btn-sm btnAcceso bg-primary text-white rounded-2 d-block w-100 regreso changeForm">
+                        Volver al login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<script src="assets/js/eventoClick.js"></script>
+<script src="assets/js/login.js"></script>
+<script src="assets/js/cambiarEstadoInput.js"></script>
+</body>
+</html>

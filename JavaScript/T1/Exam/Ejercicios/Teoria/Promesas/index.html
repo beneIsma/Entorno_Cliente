@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sesiones</title>
+</head>
+<body>
+<div id="productos"></div>
+<h1>PROMESAS</h1>
+<script>
+    //resolve es que todo ha salido bien => TRUE
+    //reject que hubo un error una especie de try catch => FALSE
+    function comprobarConexionServidor() {
+        return new Promise((resolve, reject) => {
+            let isConnected = Math.random() > 0.5;
+            console.log("Combrobando conexion...")
+            setTimeout(() => {
+                if (isConnected) {
+                    resolve("Conexion exitosa");
+                }else {
+                    reject("Error al conectarnos");
+                }
+            },2000)
+        })
+    }
+    //then es lo que hay dentro del resolve y catch es el reject.
+    //comprobarConexionServidor().then(respuesta => {
+    //    console.log(respuesta);
+    //}).catch(error => {
+    //    console.log(error);
+    //});
+
+    function crearElementos(productos)  {
+        const divProductos = document.getElementById("productos");
+
+        productos.forEach(producto => {
+            let p =  document.createElement("p");
+            p.innerText = producto.nombre;
+            divProductos.appendChild(p);
+
+        })
+    }
+
+    function obtenerProductosTienda() {
+        return new Promise((resolve, reject) => {
+            let isConnected = true || Math.random() > 0.5;
+            if(isConnected) {
+                console.log("Comprobando conexion...")
+                setTimeout(() => {
+                    resolve([{nombre:"P1",precio:12},{nombre:"P2",precio:10} ])
+                },3000)
+            }else {
+                reject("Error al conectarnos");}
+        })
+    }
+
+    obtenerProductosTienda().then(productos => {
+        crearElementos(productos)}).catch(error => alert(error))
+</script>
+</body>
+</html>
